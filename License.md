@@ -1,1 +1,2 @@
-# License
+* Emoji fonts (under the `assets/fonts` subdirectory) are under the [SIL Open Font License, version 1.1](fonts/LICENSE).
+* Tools and some image resources are under the [Apache license, version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
