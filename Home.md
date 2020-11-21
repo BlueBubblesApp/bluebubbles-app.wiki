@@ -10,6 +10,8 @@ If you would like to find out more, you can visit our website: https://bluebubbl
 
 * [FAQ](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/FAQ)
 * [Contribution Guide](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Contribution-Guide)
+* [Disclaimers](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Disclaimers)
+* [Licenses](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Licenses)
 * [Report a Bug](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/issues)
 
 ## Useful links
