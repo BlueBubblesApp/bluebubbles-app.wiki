@@ -6,9 +6,57 @@ We encourage all contributions to this project! All we ask are you follow these 
 * Comment your code
 * Follow [dart doc guidelines](https://dart.dev/guides/language/effective-dart)
 
-Please find links below to each of the contribution guides, per app:
+## Pre-requisites
 
-* [Android App]()
-* [Server App]()
-* [Desktop App]()
-* Web App (TBD)
+Please make sure you have completed the following pre-requisites:
+
+* Install Git: [download](https://git-scm.com/downloads)
+* Install the Dart SDK: [guide/download](https://dart.dev/get-dart)
+* Install Flutter: [guide/download](https://flutter.dev/docs/get-started/install)
+* Install a code editor. Here are a few recommended editors:
+    - [Visual Studio Code](https://code.visualstudio.com/download)
+    - [Android Studio](https://developer.android.com/studio)
+    - [Atom](https://atom.io/)
+
+Once you have a code editor installed, remember to install all of the required plugins/extensions such as the following:
+
+* Dart
+* Flutter
+
+## Building your own Flutter Engine (Optional)
+
+One feature that is not yet native in the Dart/Flutter languages is the ability to use a keyboard to send an image to an app. For example, the ability to use the GIF keyboard in Google's Keyboard to send a GIF. There is currently an open GitHub issue for the Flutter team to implement this feature. However, as of writing this, it is not supported. You can follow the progress of the feature here:
+
+[GitHub Issue - Image keyboard support](https://github.com/flutter/flutter/issues/20796)
+
+That said, we have modified the Flutter engine and Flutter framework to support GIF insertion from a keyboard. We have forked the Flutter engine repository, and the flutter framework repository to integrate this feature for BlueBubbles. You can view the forked repositories here:
+
+* [Flutter Engine](https://github.com/BlueBubblesApp/engine)
+* [Flutter Framework](https://github.com/BlueBubblesApp/flutter)
+
+If you would like to get this feature in your own personal builds, you will need to compile your own Flutter engine, which can take a few hours to complete. You can find a guide on how to setup a Flutter development environment here:
+
+[Setting up the Engine development environment](https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment)
+
+Make sure to use the Engine repository listed above when cloning from Git (using `gclient sync`)
+
+## Forking the Repositories
+
+In order to start contributing, follow these steps:
+
+1. Create a GitHub account
+2. Fork the `BlueBubbles-Android-App` repository: [here](https://github.com/BlueBubblesApp/BlueBubbles-Android-App)
+3. On your desktop, clone your forked repository:
+    * HTTPS: `git clone https://github.com/BlueBubblesApp/BlueBubbles-Android-App.git`
+    * SSH: `git clone git@github.com:BlueBubblesApp/BlueBubbles-Android-App.git`
+4. Set the upstream to our main repo (this will allow you to pull official changes)
+    * `git remote add upstream git@github.com:BlueBubblesApp/BlueBubbles-Android-App.git`
+5. Fetch all the required branches/code
+    * `git fetch`
+    * `git fetch upstream`
+6. Pull the latest changes, or a specific branch you want to start from
+    * Pull code from the main repository's master branch: `git pull upstream master`
+    * Checkout a specific branch: `git checkout upstream <name of branch>`
+7. Create your own branch
+    * `git checkout -b <your name>/<feature>`
+    * Example: `git checkout -b zach/improved-animations`
