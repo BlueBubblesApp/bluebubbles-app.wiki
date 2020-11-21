@@ -10,9 +10,9 @@ We encourage all contributions to this project! All we ask are you follow these 
 
 Please make sure you have completed the following pre-requisites:
 
-* Install Git: [here](https://git-scm.com/downloads)
-* Install the Dart SDK: [guide](https://dart.dev/get-dart)
-* Install Flutter: [guide](https://flutter.dev/docs/get-started/install)
+* Install Git: [download](https://git-scm.com/downloads)
+* Install the Dart SDK: [guide/download](https://dart.dev/get-dart)
+* Install Flutter: [guide/download](https://flutter.dev/docs/get-started/install)
 * Install a code editor. Here are a few recommended editors:
     - [Visual Studio Code](https://code.visualstudio.com/download)
     - [Android Studio](https://developer.android.com/studio)
