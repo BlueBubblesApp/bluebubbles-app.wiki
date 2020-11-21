@@ -1,1 +1,1 @@
-# Disclaimers
+* The code provided is for educational purposes only. Apple is a trademark of Apple Inc., registered in the U.S. and other countries.
