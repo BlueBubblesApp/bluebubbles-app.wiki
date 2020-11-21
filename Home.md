@@ -15,6 +15,12 @@ If you would like to find out more, you can visit our website: https://bluebubbl
     - Please submit any issues with the app here so we can properly track them! Remember to search before opening a ticket :)
     - Contribution is *always* appreciated and needed! Feel free to download our source, make changes, and submit a pull request.
 
+## Table of Contents
+
+* [FAQ](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/FAQ)
+* [Contribution Guide](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Contribution-Guide)
+* [Report a Bug](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/issues)
+
 ## Getting Started
 
 All android builds can be found in [here](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/releases)
