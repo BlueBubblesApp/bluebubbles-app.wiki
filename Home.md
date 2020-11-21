@@ -26,9 +26,3 @@ After downloading both, follow our tutorial [here](https://bluebubbles.app/insta
 ## Contributing
 
 Please check out our contribution guide here: 
-
-We have very simple requirements to contribute.
-
-- Write clean code
-- Comment your code
-- Follow [dart doc guidelines](https://dart.dev/guides/language/effective-dart)
