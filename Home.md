@@ -13,6 +13,7 @@ If you would like to find out more, you can visit our website: https://bluebubbl
 * [Disclaimers](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Disclaimers)
 * [Licenses](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Licenses)
 * [Report a Bug](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/issues)
+* [Donating](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Donating)
 
 ## Useful links
 
