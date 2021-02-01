@@ -21,7 +21,7 @@ Once you have a code editor installed, remember to install all of the required p
 * Dart
 * Flutter
 
-## Building your own Flutter Engine (Optional)
+## Getting GIF Keyboard Support
 
 One feature that is not yet native in the Dart/Flutter languages is the ability to use a keyboard to send an image to an app. For example, the ability to use the GIF keyboard in Google's Keyboard to send a GIF. There is currently an open GitHub issue for the Flutter team to implement this feature. However, as of writing this, it is not supported. You can follow the progress of the feature here:
 
@@ -32,7 +32,28 @@ That said, we have modified the Flutter engine and Flutter framework to support 
 * [Flutter Engine](https://github.com/BlueBubblesApp/engine)
 * [Flutter Framework](https://github.com/BlueBubblesApp/flutter)
 
-If you would like to get this feature in your own personal builds, you will need to compile your own Flutter engine, which can take a few hours to complete. You can find a guide on how to setup a Flutter development environment here:
+If you would like to get this feature in your own personal builds, you have 2 options. The first option is to build your own Flutter Engine with the GIF Keyboard changes. The second option is to download my pre-built Flutter Engine with the changes already made to the Flutter SDK, `v1.22.4`
+
+Once you have a custom Flutter Engine built, you will be able to use it when using `flutter run`, `flutter build`, etc. There are 2 additional CLI params/flags you need to use to reference the custom Flutter Engine:
+
+* `--local-engine`
+    - This specifies which of the engines to use (debug, profile, release, etc.)
+* `--local-engine-src-path`
+    - This specifies the path to the built Flutter Engine
+
+You can use the flags above, like so: `flutter run --debug --local-engine=android_debug_unopt --local-engine-src-path=/path/to/your/extracted/engine/src`
+
+### Using my Pre-built Flutter Engine (Optional)
+
+This method will only work if you are running Ubuntu 18.04. Building your own custom Flutter Engine only works on a few Operating Systems. Ubuntu 18.04 is one of those, and newer versions of Ubuntu are not supported as of writing this. I am unsure if this build will work on other Unix flavors, that is for you to try and find out! If you want a sure-fire way to use the custom engine, just use Ubuntu 18.04
+
+**Flutter Engine Download**: https://mega.nz/file/sxJXnQoR#XNwRm7aDdqV7UTxKisiFflI2fWur4Hb2S9Ud2BwzNcg
+
+Download the .zip file above and extract it somewhere. The location doesn't really matter, as long as you can reference it when you add the additional CLI params/flags like above
+
+### Building your own Flutter Engine (Optional)
+
+If you would like to compile your own engine to get GIF insertion, you can via Google's official guide, which can take a few hours to complete. You can find a guide on how to setup a Flutter development environment here:
 
 [Setting up the Engine development environment](https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment)
 
