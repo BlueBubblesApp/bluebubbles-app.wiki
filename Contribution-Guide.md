@@ -63,6 +63,14 @@ Make sure to use the BlueBubbles Flutter Engine repository listed above when clo
 
 Once the Flutter Engine is built, you will also need to make similar changes in the Flutter Framework (SDK) so that you can actually utilize the new `onContentCommitted` hooks. Luckily, we have done most of the work for you. Simply checkout the BlueBubbles Flutter Framework repository (master branch) and use that as your Flutter SDK (make sure to add any environmental references to the bin path)
 
+### Building a "release" build
+
+Here is how you can build a "release" build. A build that is optimized and has no extra debugging or profiling tools. This type of build will run the smoothest for you. All you have to do is run the following:
+
+**ARM Devices**: `flutter build apk --release --split-per-abi --local-engine=android_release --local-engine-src-path=/path/to/your/extracted/engine/src`
+
+**ARM x64 Devices**: `flutter build apk --release --split-per-abi --local-engine=android_release_arm64 --target-platform=android-arm64 --local-engine-src-path=/path/to/your/extracted/engine/src`
+
 ## Forking the Repository
 
 In order to start contributing, follow these steps:
