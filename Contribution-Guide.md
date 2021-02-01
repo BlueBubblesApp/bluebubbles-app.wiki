@@ -57,7 +57,11 @@ If you would like to compile your own engine to get GIF insertion, you can via G
 
 [Setting up the Engine development environment](https://github.com/flutter/flutter/wiki/Setting-up-the-Engine-development-environment)
 
-Make sure to use the Engine repository listed above when cloning from Git (using `gclient sync`)
+Make sure to use the BlueBubbles Flutter Engine repository listed above when cloning from Git (using `gclient sync`)
+
+### Modifying the Flutter Framework
+
+Once the Flutter Engine is built, you will also need to make similar changes in the Flutter Framework (SDK) so that you can actually utilize the new `onContentCommitted` hooks. Luckily, we have done most of the work for you. Simply checkout the BlueBubbles Flutter Framework repository (master branch) and use that as your Flutter SDK (make sure to add any environmental references to the bin path)
 
 ## Forking the Repository
 
