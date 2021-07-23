@@ -9,12 +9,15 @@ We encourage all contributions to this project! All we ask are you follow these 
 Please make sure you have completed the following pre-requisites:
 
 * Install Git: [download](https://git-scm.com/downloads)
+* Install Java: [download](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
 * Install the Dart SDK: [guide/download](https://dart.dev/get-dart)
 * Install Flutter: [guide/download](https://flutter.dev/docs/get-started/install)
-* Install a code editor. Here are a few recommended editors:
+* Install Android Studio [download](https://developer.android.com/studio)
+    - Also install the Flutter & Dart Plugins via the Plugin Manager
+    - If you wish you use a virtual Android device, install one via the AVD Manager
+    - Install Command Line Tools via the SDK Tools interface
+* Install a code editor (if you don't want to use Android Studio). Here is my preferred editor:
     - [Visual Studio Code](https://code.visualstudio.com/download)
-    - [Android Studio](https://developer.android.com/studio)
-    - [Atom](https://atom.io/)
 
 Once you have a code editor installed, remember to install all of the required plugins/extensions such as the following:
 
