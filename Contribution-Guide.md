@@ -22,6 +22,66 @@ Once you have a code editor installed, remember to install all of the required p
 
 * Dart
 * Flutter
+* Intellisense/Intellicode
+
+## Forking the Repository
+
+In order to start contributing, follow these steps:
+
+1. Create a GitHub account
+2. Fork the `BlueBubbles-Android-App` repository: [here](https://github.com/BlueBubblesApp/BlueBubbles-Android-App)
+    * Click the fork button at the top right of your brwoser
+3. On your projects folder (or any preferred folder), clone your forked repository:
+    * HTTPS: `git clone https://github.com/BlueBubblesApp/BlueBubbles-Android-App.git`
+    * SSH: `git clone git@github.com:BlueBubblesApp/BlueBubbles-Android-App.git`
+4. Set the upstream to our main repo (this will allow you to pull official changes)
+    * `git remote add upstream git@github.com:BlueBubblesApp/BlueBubbles-Android-App.git`
+5. Fetch all the required branches/code
+    * `git fetch`
+    * `git fetch upstream`
+6. Pull the latest changes, or a specific branch you want to start from
+    * Pull code from the main repository's master branch: `git pull upstream master`
+    * Checkout a specific branch: `git checkout upstream <name of branch>`
+
+## Picking an Issue
+
+If you are working on something that does not have an issue created for it yet, please create an issue for it so we can easily track it. Otherwise, check out our issues page [here](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/issues), and here are some tips:
+
+* I have labelled issues by difficulty. You can add `label:"Difficulty: Easy"` to the query to filter. The options are Easy, Medium, or Hard.
+    - Some issues have 2 Difficulty labels. This just means they are somewhere in between the two difficulties.
+* I have also labelled issues by if they are bugs (`bug`)or feature requests (`enhancement`)
+* If you are new to Flutter/Dart, you can filter on issues with the `label:"good first issue"`
+    - Though, you may find issues with similar difficulty by just filtering on the `Difficulty: Easy` label
+
+## Committing Code
+
+When you are ready to work on the code, follow these steps.
+
+1. Create your own branch
+    * `git checkout -b <your name>/<feature|bug>/<short descriptor>`
+    * Example: `git checkout -b zach/feature/improved-animations`
+2. Make your code changes :)
+3. Stage your changes to the commit using a code-editor plugin, or Git directly
+    * Stage a specific file: `git add <file name>`
+    * Stage all changes: `git add -A`
+4. Commit your changes
+    * `git commit -m "<Description of your changes>"`
+5. Push your changes to your forked repository
+    * `git push origin <your branch name>`
+
+## Submitting a Pull-Request
+
+Once you have made all your changes, follow these instructions:
+
+1. Login to GitHub's website
+2. Go to your forked `BlueBubbles-Android-App` repository
+3. Go to the `Pull requests` tab
+4. Create a new Pull request, merging your changes into the main `development` branch
+5. Please include the following information with your pull request:
+    * The problem
+    * What your code solves
+    * How you fixed it
+6. Once submitted, your changes will be reviewed, and hopefully committed into the master branch!
 
 ## Getting GIF Keyboard Support
 
@@ -72,49 +132,3 @@ Here is how you can build a "release" build. A build that is optimized and has n
 **ARM Devices**: `flutter build apk --release --split-per-abi --local-engine=android_release --local-engine-src-path=/path/to/your/extracted/engine/src`
 
 **ARM x64 Devices**: `flutter build apk --release --split-per-abi --local-engine=android_release_arm64 --target-platform=android-arm64 --local-engine-src-path=/path/to/your/extracted/engine/src`
-
-## Forking the Repository
-
-In order to start contributing, follow these steps:
-
-1. Create a GitHub account
-2. Fork the `BlueBubbles-Android-App` repository: [here](https://github.com/BlueBubblesApp/BlueBubbles-Android-App)
-3. On your desktop, clone your forked repository:
-    * HTTPS: `git clone https://github.com/BlueBubblesApp/BlueBubbles-Android-App.git`
-    * SSH: `git clone git@github.com:BlueBubblesApp/BlueBubbles-Android-App.git`
-4. Set the upstream to our main repo (this will allow you to pull official changes)
-    * `git remote add upstream git@github.com:BlueBubblesApp/BlueBubbles-Android-App.git`
-5. Fetch all the required branches/code
-    * `git fetch`
-    * `git fetch upstream`
-6. Pull the latest changes, or a specific branch you want to start from
-    * Pull code from the main repository's master branch: `git pull upstream master`
-    * Checkout a specific branch: `git checkout upstream <name of branch>`
-
-## Committing Code
-
-1. Make your code changes :)
-2. Create your own branch
-    * `git checkout -b <your name>/<feature>`
-    * Example: `git checkout -b zach/improved-animations`
-3. Stage your changes to the commit using a code-editor plugin, or Git directly
-    * Stage a specific file: `git add <file name>`
-    * Stage all changes: `git add -A`
-4. Commit your changes
-    * `git commit -m "<Description of your changes>"`
-5. Push your changes to your forked repository
-    * `git push origin <your branch name>`
-
-## Submitting a Pull-Request
-
-Once you have made all your changes, follow these instructions:
-
-1. Login to GitHub's website
-2. Go to your forked `BlueBubbles-Android-App` repository
-3. Go to the `Pull requests` tab
-4. Create a new Pull request, merging your changes into the main `development` branch
-5. Please include the following information with your pull request:
-    * The problem
-    * What your code solves
-    * How you fixed it
-6. Once submitted, your changes will be reviewed, and hopefully committed into the master branch!
