@@ -1,10 +1,10 @@
 # Build and deploy yourself
 
+**Note: The following guides are tailored to the Android Studio IDE
+
 ### Pre-requisites
 * Complete the [Pre-Requisites](https://github.com/BlueBubblesApp/bluebubbles-app/wiki/Contribution-Guide#pre-requisites) and [Forking the Repository](https://github.com/BlueBubblesApp/bluebubbles-app/wiki/Contribution-Guide#forking-the-repository) steps in the [Contribution Guide](https://github.com/BlueBubblesApp/bluebubbles-app/wiki/Contribution-Guide)
 * You will notice under the "Dart Analysis" tab at the bottom of the window that there are some errors related to `content commit`. Click on each of these errors and comment them out using `//` at the beginning of those lines. For example, `onContentCommitted: onContentCommit,` should become `//onContentCommitted: onContentCommit,`.
-
-**Note: The following guides are tailored to the Android Studio IDE
 
 ## Android
 
