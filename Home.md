@@ -29,6 +29,7 @@ If you need help setting up the app, have any issues or feature requests, or jus
 ## Table of Contents
 
 * [FAQ](https://bluebubbles.app/faq)
+* [Build Yourself](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Build-Yourself)
 * [Contribution Guide](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Contribution-Guide)
 * [Legal](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/wiki/Legal)
 * [Report a Bug](https://github.com/BlueBubblesApp/BlueBubbles-Android-App/issues)
