@@ -1,4 +1,6 @@
 ## Main Developers
 
-- Zach ([GitHub Profile](https://github.com/zlshames))
-- Brandon ([GitHub Profile](https://github.com/bricktheworld))
+- [Zach](https://github.com/zlshames)
+- [Tanay](https://github.com/tneotia)
+- [Joel](https://github.com/jjoelj)
+- [Maxwell](https://github.com/maxwellfortney)
