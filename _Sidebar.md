@@ -1,1 +1,1 @@
-[Docs](https://docs.bluebubbles.app/bluebubbles-clients/)
+[View Docs](https://docs.bluebubbles.app/bluebubbles-clients/)
